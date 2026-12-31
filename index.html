@@ -319,45 +319,658 @@
     <div class="wrap">
       <div class="works-head reveal">
         <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="wk_eyebrow">Избранные работы</span></p>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="wk_eyebrow">Концепты · 42 шаблона</span></p>
           <h2 id="works-title" class="section-title"><span data-i18n="wk_title_1">Концепты</span><br><em data-i18n="wk_title_2">для разных ниш</em></h2>
         </div>
-        <p class="section-lead" data-i18n="wk_lead">Это дизайн-концепты, а не проекты клиентов. Они показывают, как может выглядеть сайт в разных нишах.</p>
+        <p class="section-lead" data-i18n="wk_lead">Это дизайн-концепты, а не проекты клиентов. Они показывают, как может выглядеть сайт в разных нишах. Нажмите на любой шаблон, чтобы рассмотреть его и узнать, для какой ниши он подходит лучше всего.</p>
       </div>
 
-      <div class="works-grid">
-        <figure class="work work-lg reveal">
-          <div class="work-media"><img src="assets/work-41.webp" width="1440" height="810" alt="Концепт сайта бьюти-дома Maison Peau" data-i18n-alt="alt_41" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Maison Peau</span><span class="work-cat" data-i18n="cat_41">Бьюти-дом</span></figcaption>
+      <div class="gallery-bar reveal">
+        <div class="gallery-filters" role="group" aria-label="Фильтр по нишам" data-i18n-aria="gl_filter_aria">
+        <button type="button" class="gf is-active" data-filter="all" aria-pressed="true"><span data-cat-label="all">Все</span><sup>42</sup></button>
+        <button type="button" class="gf" data-filter="beauty" aria-pressed="false"><span data-cat-label="beauty">Бьюти</span><sup>4</sup></button>
+        <button type="button" class="gf" data-filter="food" aria-pressed="false"><span data-cat-label="food">Еда и напитки</span><sup>5</sup></button>
+        <button type="button" class="gf" data-filter="shops" aria-pressed="false"><span data-cat-label="shops">Магазины и хендмейд</span><sup>13</sup></button>
+        <button type="button" class="gf" data-filter="services" aria-pressed="false"><span data-cat-label="services">Услуги</span><sup>9</sup></button>
+        <button type="button" class="gf" data-filter="estate" aria-pressed="false"><span data-cat-label="estate">Недвижимость и отдых</span><sup>4</sup></button>
+        <button type="button" class="gf" data-filter="business" aria-pressed="false"><span data-cat-label="business">Бизнес и tech</span><sup>7</sup></button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <figure class="tpl" data-cat="beauty" data-id="01">
+          <a class="tpl-link" href="assets/templates/01-full.webp" data-open="01" aria-label="Открыть концепт ATELIER SOL">
+            <span class="tpl-media">
+              <img src="assets/templates/01-thumb.webp" width="800" height="450" alt="Концепт: ATELIER SOL — Бьюти-ателье" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">01</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">ATELIER SOL</span>
+              <span class="tpl-kind" data-kind>Бьюти-ателье</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-sm reveal">
-          <div class="work-media"><img src="assets/work-42.webp" width="1440" height="810" alt="Концепт сайта нишевой парфюмерии Vespera" data-i18n-alt="alt_42" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Vespera Parfums</span><span class="work-cat" data-i18n="cat_42">Нишевая парфюмерия</span></figcaption>
+        <figure class="tpl" data-cat="services" data-id="02">
+          <a class="tpl-link" href="assets/templates/02-full.webp" data-open="02" aria-label="Открыть концепт FORMA SCHOOL">
+            <span class="tpl-media">
+              <img src="assets/templates/02-thumb.webp" width="800" height="450" alt="Концепт: FORMA SCHOOL — Школа дизайна" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">02</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">FORMA SCHOOL</span>
+              <span class="tpl-kind" data-kind>Школа дизайна</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-28.webp" width="1440" height="810" alt="Концепт сайта чартера яхт Azure Charter" data-i18n-alt="alt_28" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Azure Charter</span><span class="work-cat" data-i18n="cat_28">Чартер яхт</span></figcaption>
+        <figure class="tpl" data-cat="estate" data-id="03">
+          <a class="tpl-link" href="assets/templates/03-full.webp" data-open="03" aria-label="Открыть концепт MONOLITH ESTATES">
+            <span class="tpl-media">
+              <img src="assets/templates/03-thumb.webp" width="800" height="450" alt="Концепт: MONOLITH ESTATES — Агентство недвижимости" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">03</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">MONOLITH ESTATES</span>
+              <span class="tpl-kind" data-kind>Агентство недвижимости</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-30.webp" width="1440" height="810" alt="Концепт дашборда аналитики Pulse Metrics" data-i18n-alt="alt_30" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Pulse Metrics</span><span class="work-cat" data-i18n="cat_30">SaaS-аналитика</span></figcaption>
+        <figure class="tpl" data-cat="services" data-id="04">
+          <a class="tpl-link" href="assets/templates/04-full.webp" data-open="04" aria-label="Открыть концепт NORDIC DENTAL">
+            <span class="tpl-media">
+              <img src="assets/templates/04-thumb.webp" width="800" height="450" alt="Концепт: NORDIC DENTAL — Стоматология" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">04</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">NORDIC DENTAL</span>
+              <span class="tpl-kind" data-kind>Стоматология</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-31.webp" width="1440" height="810" alt="Концепт Instagram-магазина бенто-тортов Milk and Crumb" data-i18n-alt="alt_31" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Milk &amp; Crumb</span><span class="work-cat" data-i18n="cat_31">Бенто-торты на заказ</span></figcaption>
+        <figure class="tpl" data-cat="services" data-id="05">
+          <a class="tpl-link" href="assets/templates/05-full.webp" data-open="05" aria-label="Открыть концепт KUBUS STUDIO">
+            <span class="tpl-media">
+              <img src="assets/templates/05-thumb.webp" width="800" height="450" alt="Концепт: KUBUS STUDIO — Студия ремонта" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">05</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">KUBUS STUDIO</span>
+              <span class="tpl-kind" data-kind>Студия ремонта</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-33.webp" width="1440" height="810" alt="Концепт Instagram-магазина вязаных сумок Loop and Loom" data-i18n-alt="alt_33" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Loop &amp; Loom</span><span class="work-cat" data-i18n="cat_33">Вязаные сумки</span></figcaption>
+        <figure class="tpl" data-cat="services" data-id="06">
+          <a class="tpl-link" href="assets/templates/06-full.webp" data-open="06" aria-label="Открыть концепт APEX DETAILING">
+            <span class="tpl-media">
+              <img src="assets/templates/06-thumb.webp" width="800" height="450" alt="Концепт: APEX DETAILING — Детейлинг-студия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">06</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">APEX DETAILING</span>
+              <span class="tpl-kind" data-kind>Детейлинг-студия</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-38.webp" width="1440" height="810" alt="Концепт магазина кожаных аксессуаров Saddle and Stitch" data-i18n-alt="alt_38" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Saddle &amp; Stitch</span><span class="work-cat" data-i18n="cat_38">Кожаные аксессуары</span></figcaption>
+        <figure class="tpl" data-cat="food" data-id="07">
+          <a class="tpl-link" href="assets/templates/07-full.webp" data-open="07" aria-label="Открыть концепт VERDE BISTRO">
+            <span class="tpl-media">
+              <img src="assets/templates/07-thumb.webp" width="800" height="450" alt="Концепт: VERDE BISTRO — Ресторан" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">07</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">VERDE BISTRO</span>
+              <span class="tpl-kind" data-kind>Ресторан</span>
+            </span>
+          </a>
         </figure>
-        <figure class="work work-third reveal">
-          <div class="work-media"><img src="assets/work-35.webp" width="1440" height="810" alt="Концепт магазина керамики ручной работы Clay and Kiln" data-i18n-alt="alt_35" loading="lazy"></div>
-          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Clay &amp; Kiln</span><span class="work-cat" data-i18n="cat_35">Керамика ручной работы</span></figcaption>
+        <figure class="tpl" data-cat="shops" data-id="08">
+          <a class="tpl-link" href="assets/templates/08-full.webp" data-open="08" aria-label="Открыть концепт NORD OBJECTS">
+            <span class="tpl-media">
+              <img src="assets/templates/08-thumb.webp" width="800" height="450" alt="Концепт: NORD OBJECTS — Магазин предметов для дома" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">08</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">NORD OBJECTS</span>
+              <span class="tpl-kind" data-kind>Магазин предметов для дома</span>
+            </span>
+          </a>
         </figure>
+        <figure class="tpl" data-cat="business" data-id="09">
+          <a class="tpl-link" href="assets/templates/09-full.webp" data-open="09" aria-label="Открыть концепт VECTRA ADVISORY">
+            <span class="tpl-media">
+              <img src="assets/templates/09-thumb.webp" width="800" height="450" alt="Концепт: VECTRA ADVISORY — Консалтинговая компания" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">09</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">VECTRA ADVISORY</span>
+              <span class="tpl-kind" data-kind>Консалтинговая компания</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl" data-cat="estate" data-id="10">
+          <a class="tpl-link" href="assets/templates/10-full.webp" data-open="10" aria-label="Открыть концепт SOLSTICE EXPEDITIONS">
+            <span class="tpl-media">
+              <img src="assets/templates/10-thumb.webp" width="800" height="450" alt="Концепт: SOLSTICE EXPEDITIONS — Туристические экспедиции" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">10</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">SOLSTICE EXPEDITIONS</span>
+              <span class="tpl-kind" data-kind>Туристические экспедиции</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl" data-cat="services" data-id="11">
+          <a class="tpl-link" href="assets/templates/11-full.webp" data-open="11" aria-label="Открыть концепт KINETIC CLUB">
+            <span class="tpl-media">
+              <img src="assets/templates/11-thumb.webp" width="800" height="450" alt="Концепт: KINETIC CLUB — Фитнес-студия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">11</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">KINETIC CLUB</span>
+              <span class="tpl-kind" data-kind>Фитнес-студия</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl" data-cat="services" data-id="12">
+          <a class="tpl-link" href="assets/templates/12-full.webp" data-open="12" aria-label="Открыть концепт PAW &amp; CO.">
+            <span class="tpl-media">
+              <img src="assets/templates/12-thumb.webp" width="800" height="450" alt="Концепт: PAW &amp; CO. — Груминг для питомцев" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">12</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">PAW &amp; CO.</span>
+              <span class="tpl-kind" data-kind>Груминг для питомцев</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="estate" data-id="13">
+          <a class="tpl-link" href="assets/templates/13-full.webp" data-open="13" aria-label="Открыть концепт TIMBERLINE CABINS">
+            <span class="tpl-media">
+              <img src="assets/templates/13-thumb.webp" width="800" height="450" alt="Концепт: TIMBERLINE CABINS — Глэмпинг и домики" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">13</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">TIMBERLINE CABINS</span>
+              <span class="tpl-kind" data-kind>Глэмпинг и домики</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="14">
+          <a class="tpl-link" href="assets/templates/14-full.webp" data-open="14" aria-label="Открыть концепт OBSIDIAN LABS">
+            <span class="tpl-media">
+              <img src="assets/templates/14-thumb.webp" width="800" height="450" alt="Концепт: OBSIDIAN LABS — Крипто-платформа" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">14</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">OBSIDIAN LABS</span>
+              <span class="tpl-kind" data-kind>Крипто-платформа</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="15">
+          <a class="tpl-link" href="assets/templates/15-full.webp" data-open="15" aria-label="Открыть концепт VELOUR TALENT">
+            <span class="tpl-media">
+              <img src="assets/templates/15-thumb.webp" width="800" height="450" alt="Концепт: VELOUR TALENT — Модельное агентство" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">15</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">VELOUR TALENT</span>
+              <span class="tpl-kind" data-kind>Модельное агентство</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="services" data-id="16">
+          <a class="tpl-link" href="assets/templates/16-full.webp" data-open="16" aria-label="Открыть концепт KINDER LAB">
+            <span class="tpl-media">
+              <img src="assets/templates/16-thumb.webp" width="800" height="450" alt="Концепт: KINDER LAB — Детская студия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">16</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">KINDER LAB</span>
+              <span class="tpl-kind" data-kind>Детская студия</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="17">
+          <a class="tpl-link" href="assets/templates/17-full.webp" data-open="17" aria-label="Открыть концепт VALLEY WOODWORKS">
+            <span class="tpl-media">
+              <img src="assets/templates/17-thumb.webp" width="800" height="450" alt="Концепт: VALLEY WOODWORKS — Мебельная мастерская" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">17</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">VALLEY WOODWORKS</span>
+              <span class="tpl-kind" data-kind>Мебельная мастерская</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="18">
+          <a class="tpl-link" href="assets/templates/18-full.webp" data-open="18" aria-label="Открыть концепт SWIFT CARGO">
+            <span class="tpl-media">
+              <img src="assets/templates/18-thumb.webp" width="800" height="450" alt="Концепт: SWIFT CARGO — Грузоперевозки" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">18</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">SWIFT CARGO</span>
+              <span class="tpl-kind" data-kind>Грузоперевозки</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="19">
+          <a class="tpl-link" href="assets/templates/19-full.webp" data-open="19" aria-label="Открыть концепт TALENT BRIDGE">
+            <span class="tpl-media">
+              <img src="assets/templates/19-thumb.webp" width="800" height="450" alt="Концепт: TALENT BRIDGE — Рекрутинговое агентство" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">19</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">TALENT BRIDGE</span>
+              <span class="tpl-kind" data-kind>Рекрутинговое агентство</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="services" data-id="20">
+          <a class="tpl-link" href="assets/templates/20-full.webp" data-open="20" aria-label="Открыть концепт GEAR HOUSE">
+            <span class="tpl-media">
+              <img src="assets/templates/20-thumb.webp" width="800" height="450" alt="Концепт: GEAR HOUSE — Прокат оборудования" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">20</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">GEAR HOUSE</span>
+              <span class="tpl-kind" data-kind>Прокат оборудования</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="food" data-id="21">
+          <a class="tpl-link" href="assets/templates/21-full.webp" data-open="21" aria-label="Открыть концепт ROAST &amp; CO.">
+            <span class="tpl-media">
+              <img src="assets/templates/21-thumb.webp" width="800" height="450" alt="Концепт: ROAST &amp; CO. — Обжарщики кофе" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">21</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">ROAST &amp; CO.</span>
+              <span class="tpl-kind" data-kind>Обжарщики кофе</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="beauty" data-id="22">
+          <a class="tpl-link" href="assets/templates/22-full.webp" data-open="22" aria-label="Открыть концепт IRON &amp; BLADE">
+            <span class="tpl-media">
+              <img src="assets/templates/22-thumb.webp" width="800" height="450" alt="Концепт: IRON &amp; BLADE — Барбершоп" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">22</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">IRON &amp; BLADE</span>
+              <span class="tpl-kind" data-kind>Барбершоп</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="23">
+          <a class="tpl-link" href="assets/templates/23-full.webp" data-open="23" aria-label="Открыть концепт PETAL ARCHIVE">
+            <span class="tpl-media">
+              <img src="assets/templates/23-thumb.webp" width="800" height="450" alt="Концепт: PETAL ARCHIVE — Цветочная студия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">23</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">PETAL ARCHIVE</span>
+              <span class="tpl-kind" data-kind>Цветочная студия</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="services" data-id="24">
+          <a class="tpl-link" href="assets/templates/24-full.webp" data-open="24" aria-label="Открыть концепт ECHO ROOM">
+            <span class="tpl-media">
+              <img src="assets/templates/24-thumb.webp" width="800" height="450" alt="Концепт: ECHO ROOM — Студия звукозаписи" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">24</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">ECHO ROOM</span>
+              <span class="tpl-kind" data-kind>Студия звукозаписи</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="25">
+          <a class="tpl-link" href="assets/templates/25-full.webp" data-open="25" aria-label="Открыть концепт AURELIA FINE">
+            <span class="tpl-media">
+              <img src="assets/templates/25-thumb.webp" width="800" height="450" alt="Концепт: AURELIA FINE — Ювелирный дом" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">25</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">AURELIA FINE</span>
+              <span class="tpl-kind" data-kind>Ювелирный дом</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="food" data-id="26">
+          <a class="tpl-link" href="assets/templates/26-full.webp" data-open="26" aria-label="Открыть концепт CRUMB HOUSE">
+            <span class="tpl-media">
+              <img src="assets/templates/26-thumb.webp" width="800" height="450" alt="Концепт: CRUMB HOUSE — Пекарня" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">26</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">CRUMB HOUSE</span>
+              <span class="tpl-kind" data-kind>Пекарня</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="beauty" data-id="27">
+          <a class="tpl-link" href="assets/templates/27-full.webp" data-open="27" aria-label="Открыть концепт INK MONOLITH">
+            <span class="tpl-media">
+              <img src="assets/templates/27-thumb.webp" width="800" height="450" alt="Концепт: INK MONOLITH — Тату-студия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">27</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">INK MONOLITH</span>
+              <span class="tpl-kind" data-kind>Тату-студия</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="estate" data-id="28">
+          <a class="tpl-link" href="assets/templates/28-full.webp" data-open="28" aria-label="Открыть концепт AZURE CHARTER">
+            <span class="tpl-media">
+              <img src="assets/templates/28-thumb.webp" width="800" height="450" alt="Концепт: AZURE CHARTER — Чартер яхт" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">28</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">AZURE CHARTER</span>
+              <span class="tpl-kind" data-kind>Чартер яхт</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="29">
+          <a class="tpl-link" href="assets/templates/29-full.webp" data-open="29" aria-label="Открыть концепт STERLING LAW">
+            <span class="tpl-media">
+              <img src="assets/templates/29-thumb.webp" width="800" height="450" alt="Концепт: STERLING LAW — Юридическая фирма" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">29</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">STERLING LAW</span>
+              <span class="tpl-kind" data-kind>Юридическая фирма</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="business" data-id="30">
+          <a class="tpl-link" href="assets/templates/30-full.webp" data-open="30" aria-label="Открыть концепт PULSE METRICS">
+            <span class="tpl-media">
+              <img src="assets/templates/30-thumb.webp" width="800" height="450" alt="Концепт: PULSE METRICS — SaaS-аналитика" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">30</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">PULSE METRICS</span>
+              <span class="tpl-kind" data-kind>SaaS-аналитика</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="food" data-id="31">
+          <a class="tpl-link" href="assets/templates/31-full.webp" data-open="31" aria-label="Открыть концепт MILK &amp; CRUMB">
+            <span class="tpl-media">
+              <img src="assets/templates/31-thumb.webp" width="800" height="450" alt="Концепт: MILK &amp; CRUMB — Бенто-торты на заказ" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">31</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">MILK &amp; CRUMB</span>
+              <span class="tpl-kind" data-kind>Бенто-торты на заказ</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="food" data-id="32">
+          <a class="tpl-link" href="assets/templates/32-full.webp" data-open="32" aria-label="Открыть концепт MOMO SWEETS">
+            <span class="tpl-media">
+              <img src="assets/templates/32-thumb.webp" width="800" height="450" alt="Концепт: MOMO SWEETS — Японские сладости" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">32</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">MOMO SWEETS</span>
+              <span class="tpl-kind" data-kind>Японские сладости</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="33">
+          <a class="tpl-link" href="assets/templates/33-full.webp" data-open="33" aria-label="Открыть концепт LOOP &amp; LOOM">
+            <span class="tpl-media">
+              <img src="assets/templates/33-thumb.webp" width="800" height="450" alt="Концепт: LOOP &amp; LOOM — Вязаные сумки" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">33</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">LOOP &amp; LOOM</span>
+              <span class="tpl-kind" data-kind>Вязаные сумки</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="34">
+          <a class="tpl-link" href="assets/templates/34-full.webp" data-open="34" aria-label="Открыть концепт SOLA WAX">
+            <span class="tpl-media">
+              <img src="assets/templates/34-thumb.webp" width="800" height="450" alt="Концепт: SOLA WAX — Свечи ручной работы" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">34</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">SOLA WAX</span>
+              <span class="tpl-kind" data-kind>Свечи ручной работы</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="35">
+          <a class="tpl-link" href="assets/templates/35-full.webp" data-open="35" aria-label="Открыть концепт CLAY &amp; KILN">
+            <span class="tpl-media">
+              <img src="assets/templates/35-thumb.webp" width="800" height="450" alt="Концепт: CLAY &amp; KILN — Керамика ручной работы" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">35</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">CLAY &amp; KILN</span>
+              <span class="tpl-kind" data-kind>Керамика ручной работы</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="36">
+          <a class="tpl-link" href="assets/templates/36-full.webp" data-open="36" aria-label="Открыть концепт PERLA STUDIO">
+            <span class="tpl-media">
+              <img src="assets/templates/36-thumb.webp" width="800" height="450" alt="Концепт: PERLA STUDIO — Жемчужные украшения" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">36</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">PERLA STUDIO</span>
+              <span class="tpl-kind" data-kind>Жемчужные украшения</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="37">
+          <a class="tpl-link" href="assets/templates/37-full.webp" data-open="37" aria-label="Открыть концепт HERBA ROOM">
+            <span class="tpl-media">
+              <img src="assets/templates/37-thumb.webp" width="800" height="450" alt="Концепт: HERBA ROOM — Сухоцветы и букеты" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">37</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">HERBA ROOM</span>
+              <span class="tpl-kind" data-kind>Сухоцветы и букеты</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="38">
+          <a class="tpl-link" href="assets/templates/38-full.webp" data-open="38" aria-label="Открыть концепт SADDLE &amp; STITCH">
+            <span class="tpl-media">
+              <img src="assets/templates/38-thumb.webp" width="800" height="450" alt="Концепт: SADDLE &amp; STITCH — Кожаные изделия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">38</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">SADDLE &amp; STITCH</span>
+              <span class="tpl-kind" data-kind>Кожаные изделия</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="39">
+          <a class="tpl-link" href="assets/templates/39-full.webp" data-open="39" aria-label="Открыть концепт FOAM &amp; FLORA">
+            <span class="tpl-media">
+              <img src="assets/templates/39-thumb.webp" width="800" height="450" alt="Концепт: FOAM &amp; FLORA — Авторское мыло" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">39</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">FOAM &amp; FLORA</span>
+              <span class="tpl-kind" data-kind>Авторское мыло</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="40">
+          <a class="tpl-link" href="assets/templates/40-full.webp" data-open="40" aria-label="Открыть концепт RIBBON &amp; BOX">
+            <span class="tpl-media">
+              <img src="assets/templates/40-thumb.webp" width="800" height="450" alt="Концепт: RIBBON &amp; BOX — Подарочные боксы" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">40</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">RIBBON &amp; BOX</span>
+              <span class="tpl-kind" data-kind>Подарочные боксы</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="beauty" data-id="41">
+          <a class="tpl-link" href="assets/templates/41-full.webp" data-open="41" aria-label="Открыть концепт MAISON PEAU">
+            <span class="tpl-media">
+              <img src="assets/templates/41-thumb.webp" width="800" height="450" alt="Концепт: MAISON PEAU — Бьюти-дом" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">41</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">MAISON PEAU</span>
+              <span class="tpl-kind" data-kind>Бьюти-дом</span>
+            </span>
+          </a>
+        </figure>
+        <figure class="tpl is-extra" data-cat="shops" data-id="42">
+          <a class="tpl-link" href="assets/templates/42-full.webp" data-open="42" aria-label="Открыть концепт VESPERA">
+            <span class="tpl-media">
+              <img src="assets/templates/42-thumb.webp" width="800" height="450" alt="Концепт: VESPERA — Нишевая парфюмерия" loading="lazy" decoding="async">
+              <span class="tpl-num" aria-hidden="true">42</span>
+              <span class="tpl-open" aria-hidden="true"><span data-i18n="gl_open">Открыть</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </span>
+            <span class="tpl-cap">
+              <span class="work-tag" data-i18n="concept">Концепт</span>
+              <span class="tpl-name">VESPERA</span>
+              <span class="tpl-kind" data-kind>Нишевая парфюмерия</span>
+            </span>
+          </a>
+        </figure>
+      </div>
+
+      <div class="gallery-foot">
+        <button type="button" class="gallery-more" id="gallery-more"><span data-i18n="gl_more">Показать ещё</span><span class="gallery-more-count" id="gallery-more-count">+30</span></button>
+        <p class="gallery-status" id="gallery-status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="compare section" id="compare" aria-labelledby="compare-title">
+    <div class="wrap compare-grid">
+      <div class="compare-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="cmp_eyebrow">Интерактивный элемент</span></p>
+        <h2 id="compare-title" class="section-title"><span data-i18n="cmp_title_1">Потяните бегунок —</span><br><em data-i18n="cmp_title_2">и увидите разницу</em></h2>
+        <p class="section-lead" data-i18n="cmp_lead">Так мы показываем результат клиентам ремонта: одна и та же комната до и после, а посетитель сам двигает бегунок влево и вправо. Попробуйте — мышью, пальцем или стрелками на клавиатуре.</p>
+        <ul class="compare-points">
+          <li><span>01</span><span data-i18n="cmp_p1">Работает на компьютере и на телефоне</span></li>
+          <li><span>02</span><span data-i18n="cmp_p2">Наглядно показывает ценность работы</span></li>
+          <li><span>03</span><span data-i18n="cmp_p3">Подходит ремонту, детейлингу, бьюти и не только</span></li>
+        </ul>
+        <p class="compare-note" data-i18n="cmp_note">Демонстрация на примере концепта KUBUS Studio, это не проект клиента.</p>
+      </div>
+      <div class="compare-stage reveal">
+        <div class="kubus">
+          <div class="kubus-top"><span class="kubus-logo">KUBUS<small>STUDIO</small></span><span class="kubus-nav" aria-hidden="true"><span>PROJECTS</span><span>PROCESS</span><span>STUDIO</span></span></div>
+          <div class="kubus-body">
+            <div class="ba ba-show" data-ba>
+            <img class="ba-img ba-after" src="assets/kubus-after.webp" srcset="assets/kubus-after-sm.webp 576w, assets/kubus-after.webp 864w" sizes="(max-width: 900px) 92vw, 560px" width="864" height="1152" alt="После ремонта: светлый интерьер с дубовой мебелью" data-i18n-alt="ba_alt_after" loading="lazy" decoding="async" draggable="false">
+            <img class="ba-img ba-before" src="assets/kubus-before.webp" srcset="assets/kubus-before-sm.webp 576w, assets/kubus-before.webp 864w" sizes="(max-width: 900px) 92vw, 560px" width="864" height="1152" alt="До ремонта: бетонные стены и пол без отделки" data-i18n-alt="ba_alt_before" loading="lazy" decoding="async" draggable="false">
+            <span class="ba-label ba-label-before" data-i18n="ba_before">До</span>
+            <span class="ba-label ba-label-after" data-i18n="ba_after">После</span>
+            <div class="ba-line" aria-hidden="true"></div>
+            <div class="ba-handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Сравнение до и после ремонта" data-i18n-aria="ba_aria"><span aria-hidden="true">◂</span><span aria-hidden="true">▸</span></div>
+          </div>
+            <div class="kubus-estimate" aria-hidden="true">
+              <span class="kubus-rule"></span>
+              <b>ESTIMATE</b>
+              <dl><div><dt>AREA</dt><dd>64 M2</dd></div><div><dt>TYPE</dt><dd>TURNKEY</dd></div></dl>
+              <p class="kubus-from">FROM</p>
+              <p class="kubus-price">$19 200</p>
+              <span class="kubus-calc">CALCULATE</span>
+            </div>
+          </div>
+        </div>
+        <p class="compare-hint"><span class="compare-hint-icon" aria-hidden="true">◂ ▸</span><span data-i18n="cmp_hint">Потяните бегунок</span></p>
       </div>
     </div>
   </section>
@@ -477,7 +1090,56 @@
   </div>
 </footer>
 
+
+<div class="lb" id="lightbox" hidden aria-hidden="true">
+  <div class="lb-backdrop" data-lb-close></div>
+  <div class="lb-dialog" role="dialog" aria-modal="true" aria-labelledby="lb-name" tabindex="-1">
+    <div class="lb-top">
+      <p class="lb-counter"><span id="lb-index">01</span><span class="lb-counter-sep">/</span><span id="lb-total">42</span></p>
+      <button type="button" class="lb-close" data-lb-close aria-label="Закрыть" data-i18n-aria="lb_close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="lb-body">
+      <div class="lb-stage" id="lb-stage">
+        <img class="lb-img" id="lb-img" alt="" decoding="async">
+        <div class="lb-kubus" id="lb-kubus" hidden>
+          <div class="kubus kubus-inlb">
+            <div class="kubus-top"><span class="kubus-logo">KUBUS<small>STUDIO</small></span><span class="kubus-nav" aria-hidden="true"><span>PROJECTS</span><span>PROCESS</span><span>STUDIO</span></span></div>
+            <div class="kubus-body">
+              <div class="ba ba-lb" data-ba><img class="ba-img ba-after" src="assets/kubus-after.webp" srcset="assets/kubus-after-sm.webp 576w, assets/kubus-after.webp 864w" sizes="(max-width: 900px) 92vw, 560px" width="864" height="1152" alt="После ремонта: светлый интерьер с дубовой мебелью" data-i18n-alt="ba_alt_after" loading="lazy" decoding="async" draggable="false"><img class="ba-img ba-before" src="assets/kubus-before.webp" srcset="assets/kubus-before-sm.webp 576w, assets/kubus-before.webp 864w" sizes="(max-width: 900px) 92vw, 560px" width="864" height="1152" alt="До ремонта: бетонные стены и пол без отделки" data-i18n-alt="ba_alt_before" loading="lazy" decoding="async" draggable="false"><span class="ba-label ba-label-before" data-i18n="ba_before">До</span><span class="ba-label ba-label-after" data-i18n="ba_after">После</span><div class="ba-line" aria-hidden="true"></div><div class="ba-handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Сравнение до и после ремонта" data-i18n-aria="ba_aria"><span aria-hidden="true">◂</span><span aria-hidden="true">▸</span></div></div>
+              <div class="kubus-estimate" aria-hidden="true">
+                <span class="kubus-rule"></span>
+                <b>ESTIMATE</b>
+                <dl><div><dt>AREA</dt><dd>64 M2</dd></div><div><dt>TYPE</dt><dd>TURNKEY</dd></div></dl>
+                <p class="kubus-from">FROM</p>
+                <p class="kubus-price">$19 200</p>
+                <span class="kubus-calc">CALCULATE</span>
+              </div>
+            </div>
+          </div>
+          <p class="lb-kubus-hint"><span aria-hidden="true">◂ ▸</span> <span data-i18n="lb_kubus_hint">Потяните бегунок, чтобы сравнить «до» и «после»</span></p>
+        </div>
+        <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Предыдущий шаблон" data-i18n-aria="lb_prev"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Следующий шаблон" data-i18n-aria="lb_next"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="lb-info" id="lb-info">
+        <p class="lb-meta"><span class="work-tag" data-i18n="concept">Концепт</span><span class="lb-kind" id="lb-kind"></span></p>
+        <h3 class="lb-name" id="lb-name"></h3>
+        <p class="lb-desc" id="lb-desc"></p>
+        <div class="lb-fit">
+          <p class="lb-label" data-i18n="lb_fit">Идеально подходит для</p>
+          <p class="lb-niche" id="lb-niche"></p>
+          <ul class="lb-examples" id="lb-examples"></ul>
+        </div>
+        <p class="lb-adapt"><span class="lb-adapt-mark" aria-hidden="true">✳</span><span data-i18n="lb_adapt">Этот шаблон можно адаптировать под любую нишу.</span></p>
+        <a class="btn btn-gold lb-cta" href="#contact" data-contact="telegram" id="lb-cta"><span data-i18n="lb_cta">Хочу такой сайт</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script src="assets/contacts.js"></script>
+<script src="assets/templates.js"></script>
+<script src="assets/gallery.js"></script>
 <script src="assets/i18n.js"></script>
 <script src="script.js"></script>
 </body>
