@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>elephant — Website Studio</title>
+<meta name="description" content="elephant, Website Studio. От мысли до работающего решения: сайты, лендинги, CRM, дашборды, Telegram-боты, Mini Apps и приложения.">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="styles.css">
+<script>
+  document.documentElement.classList.add('js');
+  /* Если основной скрипт не загрузится, показываем весь контент без анимаций появления */
+  window.__elephantFallback = setTimeout(function () { document.documentElement.classList.remove('js'); }, 2500);
+  /* Запоминаем выбранный язык: применяем его до первой отрисовки */
+  try {
+    var l = localStorage.getItem('elephant-lang');
+    if (l === 'uk' || l === 'en') document.documentElement.setAttribute('data-lang', l);
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<!--
+  КОНТАКТЫ — меняются в одном месте: assets/contacts.js
+  Пока там пустые значения, кнопки ведут к блоку «Контакты» с пометкой «добавим».
+-->
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="elephant, Website Studio — наверх" data-i18n-aria="brand_aria">
+      <img class="brand-mark" src="assets/elephant-header.webp" width="56" height="51" alt="" aria-hidden="true" decoding="async">
+      <span class="brand-text"><span class="brand-name">elephant</span><span class="brand-sub"><span>WEBSITE STUDIO</span></span></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация" data-i18n-aria="nav_aria">
+      <a href="#services" data-i18n="nav_services">Услуги</a>
+      <a href="#prices" data-i18n="nav_prices">Цены</a>
+      <a href="#works" data-i18n="nav_works">Работы</a>
+      <a href="#offer" data-i18n="nav_offer">Акция</a>
+      <a href="#process" data-i18n="nav_process">Процесс</a>
+      <a href="#faq" data-i18n="nav_faq">Вопросы</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="Язык сайта" data-i18n-aria="lang_aria">
+        <button type="button" data-lang="ru" aria-pressed="true" lang="ru">RU</button>
+        <button type="button" data-lang="uk" aria-pressed="false" lang="uk">UA</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <a class="btn btn-dark header-cta" href="#contact" data-contact="telegram"><span data-i18n="cta_tg">Написать в Telegram</span></a>
+      <details class="menu">
+        <summary aria-label="Меню" data-i18n-aria="menu_aria"><span></span><span></span></summary>
+        <div class="menu-panel">
+          <a href="#services" data-i18n="nav_services">Услуги</a>
+          <a href="#prices" data-i18n="nav_prices">Цены</a>
+          <a href="#works" data-i18n="nav_works">Работы</a>
+          <a href="#offer" data-i18n="nav_offer">Акция</a>
+          <a href="#process" data-i18n="nav_process">Процесс</a>
+          <a href="#faq" data-i18n="nav_faq">Вопросы</a>
+          <a href="#contact" data-i18n="nav_contact">Контакты</a>
+          <a class="menu-cta" href="#contact" data-contact="telegram" data-i18n="cta_tg">Написать в Telegram</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span>elephant · Website Studio</p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="t t-ru">
+            <span class="hl"><span>От мысли</span></span>
+            <span class="hl"><span>до <em>работающего</em></span></span>
+            <span class="hl"><span>решения</span></span>
+          </span>
+          <span class="t t-uk" lang="uk">
+            <span class="hl"><span>Від думки</span></span>
+            <span class="hl"><span>до <em>працюючого</em></span></span>
+            <span class="hl"><span>рішення</span></span>
+          </span>
+          <span class="t t-en" lang="en">
+            <span class="hl"><span>From an idea</span></span>
+            <span class="hl"><span>to a <em>working</em></span></span>
+            <span class="hl"><span>solution</span></span>
+          </span>
+        </h1>
+        <p class="hero-triad"><span data-i18n="triad_1">Сила идеи.</span><span data-i18n="triad_2">Точность решения.</span><span data-i18n="triad_3">Технологии, которые работают.</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#contact" data-contact="telegram"><span data-i18n="cta_tg">Написать в Telegram</span></a>
+          <a class="btn btn-line" href="#prices" data-i18n="cta_prices">Смотреть цены</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit"></div>
+        <div class="hero-orbit hero-orbit-2"></div>
+        <img class="hero-elephant" src="assets/elephant-hero.webp" width="676" height="620" alt="" fetchpriority="high" decoding="async">
+        <p class="hero-note"><span>01</span> <span data-i18n="hero_note">Мудрость · сила · надёжность</span></p>
+      </div>
+    </div>
+    <div class="wrap hero-foot">
+      <ul class="hero-services">
+        <li data-i18n="s_sites">Сайты</li><li data-i18n="s_landing">Лендинги</li><li data-i18n="s_crm">CRM-системы</li><li data-i18n="s_dash">Дашборды</li><li data-i18n="s_tg">Telegram-боты</li><li>Mini Apps</li><li data-i18n="s_apps">Приложения</li>
+      </ul>
+      <p class="hero-currency" data-i18n="currency">Цены в USD и EUR</p>
+    </div>
+  </section>
+
+  <section class="services section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="nav_services">Услуги</span></p>
+        <h2 id="services-title" class="section-title"><span data-i18n="sv_title_1">Всё, что нужно бизнесу</span><br><em data-i18n="sv_title_2">в цифровой среде</em></h2>
+        <p class="section-lead" data-i18n="sv_lead">От первого лендинга до CRM, дашборда и приложения — собираем решение под вашу задачу.</p>
+      </div>
+
+      <div class="stack">
+        <article class="stack-card" style="--i:0">
+          <div class="stack-num">01</div>
+          <div class="stack-body">
+            <h3 data-i18n="s_sites">Сайты</h3>
+            <p data-i18n="sv1_p">Визитки, корпоративные многостраничные сайты и интернет-магазины.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="t_card">Сайт-визитка</li><li data-i18n="t_corp">Корпоративный</li><li data-i18n="t_shop">Интернет-магазин</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <article class="stack-card stack-card-alt" style="--i:1">
+          <div class="stack-num">02</div>
+          <div class="stack-body">
+            <h3 data-i18n="s_landing">Лендинги</h3>
+            <p data-i18n="sv2_p">Шаблонные — сборка на готовом шаблоне с доработкой. Авторские — уникальный дизайн, структура, тексты и аналитика.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="t_lt">Шаблонный</li><li data-i18n="t_la">Авторский</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <article class="stack-card" style="--i:2">
+          <div class="stack-num">03</div>
+          <div class="stack-body">
+            <h3 data-i18n="s_crm">CRM-системы</h3>
+            <p data-i18n="sv3_p">От мини-CRM под одну задачу до кастомной CRM и полной системы.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="t_crm1">Мини-CRM</li><li data-i18n="t_crm2">Кастомная</li><li data-i18n="t_crm3">Полная система</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <article class="stack-card stack-card-dark" style="--i:3">
+          <div class="stack-num">04</div>
+          <div class="stack-body">
+            <h3 data-i18n="s_dash">Дашборды</h3>
+            <p data-i18n="sv4_p">Аналитические панели для бизнеса: от базовой с 3–5 виджетами до продвинутой.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="t_d1">Базовый</li><li data-i18n="t_medium">Средний</li><li data-i18n="t_d3">Продвинутый</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <article class="stack-card" style="--i:4">
+          <div class="stack-num">05</div>
+          <div class="stack-body">
+            <h3 data-i18n="sv5_h">Боты и Mini Apps</h3>
+            <p data-i18n="sv5_p">Telegram-боты — от простого кнопочного до бота с CRM, оплатой и несколькими сценариями. Чат-боты и Telegram Mini Apps.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="c_bots">Telegram-боты: простой, средний, сложный</li><li data-i18n="c_chats">Чат-боты — по запросу</li><li data-i18n="c_minis">Telegram Mini Apps: простой, с корзиной, сложный</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+
+        <article class="stack-card stack-card-alt" style="--i:5">
+          <div class="stack-num">06</div>
+          <div class="stack-body">
+            <h3 data-i18n="s_apps">Приложения</h3>
+            <p data-i18n="sv6_p">Простое MVP и более сложные приложения — с бэкендом, оплатой и личными кабинетами.</p>
+          </div>
+          <ul class="stack-list"><li data-i18n="t_app1">Простое</li><li data-i18n="t_app2">Среднее</li><li data-i18n="t_app3">Сложное</li></ul>
+          <a class="stack-link" href="#prices"><span data-i18n="nav_prices">Цены</span> <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
+
+      <div class="services-extra reveal">
+        <p class="services-extra-label" data-i18n="sv_extra_l">И ещё</p>
+        <p class="services-extra-text" data-i18n="sv_extra_t">Интеграции, автоматизации и аналитика — связываем сайт, бота и CRM в одну систему.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices section" id="prices" aria-labelledby="prices-title">
+    <div class="wrap prices-grid">
+      <aside class="prices-aside reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="nav_prices">Цены</span></p>
+        <h2 id="prices-title" class="section-title"><span data-i18n="pr_title_1">Фиксированный</span><br><span data-i18n="pr_title_2">прайс</span></h2>
+        <p class="section-lead" data-i18n="pr_lead">Стоимость указана в долларах США и евро по курсу НБУ на 31.12.2026. Итоговую цену фиксируем до старта работы.</p>
+        <dl class="prices-facts">
+          <div><dt data-i18n="pr_f1_t">До старта</dt><dd data-i18n="pr_f1_d">Цена фиксируется заранее</dd></div>
+          <div><dt data-i18n="pr_f2_t">Дизайн</dt><dd data-i18n="pr_f2_d">Правки на этапе дизайна включены</dd></div>
+          <div><dt data-i18n="pr_f3_t">Оплата</dt><dd data-i18n="pr_f3_d">Обычно 50/50</dd></div>
+        </dl>
+      </aside>
+
+      <div class="price-groups">
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>01</span><span data-i18n="s_tg">Telegram-боты</span></h3>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_simple">Простой</span><small data-i18n="n_tg1">Простой кнопочный бот.</small></div>
+            <div class="price-val"><b>$100 – $250</b><i>€95 – €235</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_medium">Средний</div>
+            <div class="price-val"><b>$300 – $500</b><i>€285 – €470</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_complex">Сложный</span><small data-i18n="n_tg3">С CRM, оплатой и несколькими сценариями.</small></div>
+            <div class="price-val"><b>$800 – $1000+</b><i>€755 – €945+</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_chats">Чат-боты</span><small data-i18n="pg_chat_n">Стоимость зависит от задачи.</small></div>
+            <div class="price-val"><b class="price-request" data-i18n="pg_request">по запросу</b></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>02</span><span data-i18n="s_landing">Лендинги</span></h3>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_lt">Шаблонный</span><small data-i18n="pg_lt_n">Сборка на готовом шаблоне с доработкой.</small></div>
+            <div class="price-val"><b>$200 – $600</b><i>€190 – €565</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_la">Авторский</span><small data-i18n="pg_la_n">Уникальный дизайн, структура, тексты, аналитика.</small></div>
+            <div class="price-val"><b>$400 – $1200</b><i>€375 – €1130</i></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>03</span><span data-i18n="s_sites">Сайты</span></h3>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_card">Сайт-визитка</div>
+            <div class="price-val"><b>$250 – $600</b><i>€235 – €565</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_corp">Корпоративный</span><small data-i18n="n_corp">Многостраничный сайт.</small></div>
+            <div class="price-val"><b>$800 – $2000</b><i>€755 – €1885</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_shop">Интернет-магазин</div>
+            <div class="price-val"><b data-i18n="p_from_usd_1500">от $1500</b><i data-i18n="p_from_eur_1500">от €1415</i></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>04</span><span data-i18n="s_crm">CRM-системы</span></h3>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_crm1">Мини-CRM</span><small data-i18n="pg_crm1_n">Под одну задачу.</small></div>
+            <div class="price-val"><b>$400 – $800</b><i>€375 – €755</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_crm2">Кастомная</span><small data-i18n="sv3_b_desc">Под один процесс.</small></div>
+            <div class="price-val"><b data-i18n="p_from_usd_1500">от $1500</b><i data-i18n="p_from_eur_1500">от €1415</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_crm3">Полная система</div>
+            <div class="price-val"><b data-i18n="p_from_usd_4000">от $4000</b><i data-i18n="p_from_eur_4000">от €3770</i></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>05</span><span data-i18n="s_apps">Приложения</span></h3>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_app1">Простое</div>
+            <div class="price-val"><b>$1800 – $3000</b><i>€1695 – €2830</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_app2">Среднее</div>
+            <div class="price-val"><b>$4200 – $8000</b><i>€3960 – €7540</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_app3">Сложное</div>
+            <div class="price-val"><b data-i18n="p_from_usd_9000">от $9000</b><i data-i18n="p_from_eur_9000">от €8485</i></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>06</span><span>Telegram Mini Apps</span></h3>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_simple">Простой</div>
+            <div class="price-val"><b>$300 – $600</b><i>€285 – €565</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_cart">С корзиной</div>
+            <div class="price-val"><b>$800 – $1500</b><i>€755 – €1415</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_complex">Сложный</div>
+            <div class="price-val"><b data-i18n="p_from_usd_2000">от $2000</b><i data-i18n="p_from_eur_2000">от €1885</i></div>
+          </div>
+        </div>
+
+        <div class="price-group reveal">
+          <h3 class="price-group-title"><span>07</span><span data-i18n="s_dash">Дашборды</span></h3>
+          <div class="price-row">
+            <div class="price-name"><span data-i18n="t_d1">Базовый</span><small data-i18n="pg_d1_n">3–5 виджетов.</small></div>
+            <div class="price-val"><b>$300 – $500</b><i>€285 – €470</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_medium">Средний</div>
+            <div class="price-val"><b>$600 – $1200</b><i>€565 – €1130</i></div>
+          </div>
+          <div class="price-row">
+            <div class="price-name" data-i18n="t_d3">Продвинутый</div>
+            <div class="price-val"><b data-i18n="p_from_usd_1500">от $1500</b><i data-i18n="p_from_eur_1500">от €1415</i></div>
+          </div>
+        </div>
+
+        <p class="price-note reveal" data-i18n="pr_note">Цены указаны в долларах США и евро. Суммы в евро пересчитаны по курсу НБУ на 31.12.2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="works section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="works-head reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="wk_eyebrow">Избранные работы</span></p>
+          <h2 id="works-title" class="section-title"><span data-i18n="wk_title_1">Концепты</span><br><em data-i18n="wk_title_2">для разных ниш</em></h2>
+        </div>
+        <p class="section-lead" data-i18n="wk_lead">Это дизайн-концепты, а не проекты клиентов. Они показывают, как может выглядеть сайт в разных нишах.</p>
+      </div>
+
+      <div class="works-grid">
+        <figure class="work work-lg reveal">
+          <div class="work-media"><img src="assets/work-41.webp" width="1440" height="810" alt="Концепт сайта бьюти-дома Maison Peau" data-i18n-alt="alt_41" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Maison Peau</span><span class="work-cat" data-i18n="cat_41">Бьюти-дом</span></figcaption>
+        </figure>
+        <figure class="work work-sm reveal">
+          <div class="work-media"><img src="assets/work-42.webp" width="1440" height="810" alt="Концепт сайта нишевой парфюмерии Vespera" data-i18n-alt="alt_42" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Vespera Parfums</span><span class="work-cat" data-i18n="cat_42">Нишевая парфюмерия</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-28.webp" width="1440" height="810" alt="Концепт сайта чартера яхт Azure Charter" data-i18n-alt="alt_28" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Azure Charter</span><span class="work-cat" data-i18n="cat_28">Чартер яхт</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-30.webp" width="1440" height="810" alt="Концепт дашборда аналитики Pulse Metrics" data-i18n-alt="alt_30" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Pulse Metrics</span><span class="work-cat" data-i18n="cat_30">SaaS-аналитика</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-31.webp" width="1440" height="810" alt="Концепт Instagram-магазина бенто-тортов Milk and Crumb" data-i18n-alt="alt_31" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Milk &amp; Crumb</span><span class="work-cat" data-i18n="cat_31">Бенто-торты на заказ</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-33.webp" width="1440" height="810" alt="Концепт Instagram-магазина вязаных сумок Loop and Loom" data-i18n-alt="alt_33" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Loop &amp; Loom</span><span class="work-cat" data-i18n="cat_33">Вязаные сумки</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-38.webp" width="1440" height="810" alt="Концепт магазина кожаных аксессуаров Saddle and Stitch" data-i18n-alt="alt_38" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Saddle &amp; Stitch</span><span class="work-cat" data-i18n="cat_38">Кожаные аксессуары</span></figcaption>
+        </figure>
+        <figure class="work work-third reveal">
+          <div class="work-media"><img src="assets/work-35.webp" width="1440" height="810" alt="Концепт магазина керамики ручной работы Clay and Kiln" data-i18n-alt="alt_35" loading="lazy"></div>
+          <figcaption><span class="work-tag" data-i18n="concept">Концепт</span><span class="work-name">Clay &amp; Kiln</span><span class="work-cat" data-i18n="cat_35">Керамика ручной работы</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer section" id="offer" aria-labelledby="offer-title">
+    <div class="wrap offer-grid">
+      <div class="offer-figure reveal" aria-hidden="true">
+        <span class="offer-minus">−</span><span class="offer-num">65</span><span class="offer-pct">%</span>
+      </div>
+      <div class="offer-copy reveal">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="of_eyebrow">Для первых клиентов</span></p>
+        <h2 id="offer-title" class="section-title"><span data-i18n="of_title_1">Скидка 65% первым</span><br><em data-i18n="of_title_2">10 клиентам</em></h2>
+        <p class="offer-text" data-i18n="of_text">Первые 10 клиентов, которые согласны, чтобы готовый проект был опубликован как кейс в портфолио, получают скидку 65%.</p>
+        <p class="offer-cond"><span data-i18n="of_cond_l">Условие</span> <span data-i18n="of_cond_t">Разрешение на публикацию готового проекта как кейса.</span></p>
+        <a class="btn btn-gold" href="#contact" data-contact="telegram"><span data-i18n="cta_tg">Написать в Telegram</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="process section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="nav_process">Процесс</span></p>
+        <h2 id="process-title" class="section-title"><span data-i18n="pc_title_1">Понятные условия</span><br><em data-i18n="pc_title_2">с самого начала</em></h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <h3 data-i18n="pc1_h">Обсуждаем задачу</h3>
+          <p data-i18n="pc1_p">Вы рассказываете, что нужно: сайт, лендинг, бот, CRM, дашборд или приложение.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <h3 data-i18n="pc2_h">Фиксируем цену</h3>
+          <p data-i18n="pc2_p">Стоимость определяем и фиксируем до старта работы.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <h3 data-i18n="pc3_h">Делаем дизайн</h3>
+          <p data-i18n="pc3_p">Правки на этапе дизайна включены в работу.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">04</span>
+          <h3 data-i18n="pc4_h">Собираем решение</h3>
+          <p data-i18n="pc4_p">Доводим проект до работающего результата. Оплата обычно делится 50/50.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faq section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-aside reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="nav_faq">Вопросы</span></p>
+        <h2 id="faq-title" class="section-title"><span data-i18n="fq_title_1">Коротко</span><br><em data-i18n="fq_title_2">о главном</em></h2>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary><span data-i18n="fq1_q">Какие услуги вы оказываете?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq1_a">Мы делаем сайты, лендинги, CRM-системы, дашборды, чат-боты, Telegram-боты, Telegram Mini Apps и приложения, а также интеграции, автоматизации и аналитику.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="fq2_q">Сколько стоят услуги?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq2_a">Например, простой Telegram-бот — $100 – $250 (€95 – €235), шаблонный лендинг — $200 – $600 (€190 – €565), сайт-визитка — $250 – $600 (€235 – €565). Цены указаны в долларах США и евро; суммы в евро пересчитаны по курсу НБУ на 31.12.2026. Полный прайс — в разделе «Цены» выше.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="fq3_q">Цена может измениться после начала работы?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq3_a">Нет: мы фиксируем цену до старта, поэтому вы заранее знаете стоимость проекта.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="fq4_q">Входят ли правки в стоимость?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq4_a">Да, правки на этапе дизайна включены.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="fq5_q">Как проходит оплата?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq5_a">Обычно оплата делится 50/50.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="fq6_q">Как получить скидку 65%?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <p data-i18n="fq6_a">Скидка 65% действует для первых 10 клиентов при одном условии: вы разрешаете опубликовать готовый проект как кейс.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="nav_contact">Контакты</span></p>
+        <h2 id="contact-title" class="section-title"><span data-i18n="ct_title_1">Расскажите</span><br><em data-i18n="ct_title_2">о своей идее</em></h2>
+        <p class="section-lead" data-i18n="ct_lead">Опишите задачу — подберём формат решения и зафиксируем цену до старта.</p>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="#contact" data-contact="telegram"><span data-i18n="cta_tg">Написать в Telegram</span></a>
+          <a class="btn btn-line" href="#contact" data-contact="instagram"><span data-i18n="cta_ig">Instagram</span></a>
+        </div>
+      </div>
+      <ul class="contact-list reveal">
+        <li><span class="contact-label">Telegram <small data-i18n="ct_primary">основной контакт</small></span><span class="contact-value" data-contact-value="telegram" data-i18n="ct_tbd">добавим</span></li>
+        <li><span class="contact-label">Instagram</span><span class="contact-value" data-contact-value="instagram" data-i18n="ct_tbd">добавим</span></li>
+        <li><span class="contact-label" data-i18n="ct_email">Почта</span><span class="contact-value" data-contact-value="email" data-i18n="ct_tbd">добавим</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="brand brand-footer" href="#top">
+      <img class="brand-mark" src="assets/elephant-footer.webp" width="80" height="73" alt="" aria-hidden="true" decoding="async">
+      <span class="brand-text"><span class="brand-name">elephant</span><span class="brand-sub"><span>WEBSITE STUDIO</span></span></span>
+    </a>
+    <p class="footer-slogan" data-i18n="slogan">От мысли до работающего решения</p>
+    <nav class="footer-nav" aria-label="Навигация в подвале" data-i18n-aria="footer_nav_aria">
+      <a href="#services" data-i18n="nav_services">Услуги</a><a href="#prices" data-i18n="nav_prices">Цены</a><a href="#works" data-i18n="nav_works">Работы</a><a href="#faq" data-i18n="nav_faq">Вопросы</a><a href="#contact" data-i18n="nav_contact">Контакты</a>
+    </nav>
+    <p class="footer-copy">© 2026 elephant</p>
+  </div>
+</footer>
+
+<script src="assets/contacts.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
